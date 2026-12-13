@@ -146,6 +146,9 @@ def run_live(a):
         writer = cv2.VideoWriter(a.record, cv2.VideoWriter_fourcc(*"mp4v"), 30, (W, H))
 
     title = "hand_fx  (q = quit, d = debug dots)"
+    cv2.namedWindow(title, cv2.WINDOW_NORMAL | cv2.WINDOW_GUI_NORMAL)
+    cv2.resizeWindow(title, 960, 540)
+    cv2.moveWindow(title, 0, 40)
     start = time.time()
     while True:
         ok, frame = cap.read()
