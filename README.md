@@ -152,12 +152,3 @@ doom_fx/
 Want a new gesture? Add a function in `gestures.py`, then use it in `Scene.process` in
 `hand_fx.py`. Want a different effect on the palm? `PalmCircles` in `effects.py` is the one to
 change.
-
-
-## Credits
-
-Hand tracking by [MediaPipe](https://github.com/google-ai-edge/mediapipe), 
-video by [Runway](https://github.com/runwayml). 
-Made by Anusha ([@theunscratchedstories](https://www.instagram.com/theunscratchedstories/)).
-
-
